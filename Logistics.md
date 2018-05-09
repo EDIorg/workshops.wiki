@@ -28,4 +28,4 @@
 
 **Good coffee/espresso** can be found at [Satellite Coffee in the Student Union Building](https://www.google.com/maps/place/Student+Union+Building/@35.0826638,-106.6204833,329m/data=!3m1!1e3!4m5!3m4!1s0x87220b5d7861dba3:0x9f2097d54c16f02c!8m2!3d35.0836488!4d-106.6200641?shorturl=1).
 
-**Restaurants** within the immediate vicinity of the UNM and hotel.
+**[Restaurants](https://github.com/IMCR-Hackathon/HackathonCentral/wiki/Area-restaraunts)** within the immediate vicinity of the UNM and hotel.
