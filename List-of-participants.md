@@ -1,12 +1,12 @@
-* Katherine Beirne
-* Alina Drebin
-* Sarah Elmendorf
-* Gabriel Kamener
-* Li Kui
-* Katharine Leigh
-* Mary Martin
-* Vanessa Morgan
-* An Thai Nguyen
-* Prita Novita
-* Xulong Peng
-* Abby Pennington
+* Katherine Beirne (National Park Service)
+* Alina Drebin (University of Michigan, Computer Sciences)
+* Sarah Elmendorf (University of Colorado)
+* Gabriel Kamener (University of Florida)
+* Li Kui (University of California, Santa Barbara)
+* Katharine Leigh (The Nature Conservancy)
+* Mary Martin (University of New Hampshire)
+* Vanessa Morgan (State University of New York)
+* An Nguyen (Bennington College)
+* Prita Novita (University of Rhode Island)
+* Xulong Peng (KOFS)
+* Abby Pennington (University of Illinois Urbana-Champaign)
