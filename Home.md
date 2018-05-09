@@ -1,0 +1,10 @@
+The hands-on workshop “Creating EML with R and publishing data packages in the EDI repository" will be held June 5-7, 2018 at the University of New Mexico-Albuquerque.
+
+The goal of our workshop is to enhance research projects’ efficiency in archiving their data packages in accordance with the standards developed by the ecological research community.
+
+Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu) and Colin Smith (csmith.tar@gmail.com).
+
+List of important links:
+* Call for participation
+
+
