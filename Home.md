@@ -5,6 +5,8 @@ The goal of our workshop is to enhance research projects’ efficiency in archiv
 Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu) and Colin Smith (csmith.tar@gmail.com).
 
 List of important links:
-* Call for participation
+
+* [Call for participation](https://environmentaldatainitiative.org/events/training-webinars-workshops/hands-on-workshop-creating-eml-and-publishing-data-packages-in-the-edi-repository/)
+* [Code of Conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
 
 
