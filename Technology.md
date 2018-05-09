@@ -1,4 +1,4 @@
-If available, please bring a wireless-enabled laptop to the workshop. You must have administrative privileges on your laptop so that any needed software installs are possible. Recommended software include:
+We will be having access to a computer lab with the necessary software installed. However, it might also be helpful to install the software on your laptop/PC so that it is available after the workshop. The recommended software includes:
 
     Windows 7 or higher
     Microsoft Office (Excel, Word, Access)
