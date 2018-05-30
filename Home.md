@@ -12,5 +12,7 @@ List of important links:
 * [List of Participants](https://github.com/EDIorg/workshops/wiki/List-of-participants)
 * [List of EDI Summer Fellows](https://github.com/EDIorg/workshops/wiki/List-of-EDI-summer-fellows)
 * [Logistics](https://github.com/EDIorg/workshops/wiki/Logistics)
+* [Presentations]
+
 
 
