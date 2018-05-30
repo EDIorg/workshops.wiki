@@ -8,7 +8,7 @@ List of important links:
 
 * [Call for Participation](https://environmentaldatainitiative.org/events/training-webinars-workshops/hands-on-workshop-creating-eml-and-publishing-data-packages-in-the-edi-repository/)
 * [EDI Code of Conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
-* [Agenda](https://docs.google.com/document/d/1yMpFPntvDCBlS6XlbiR6jCXuO-xqHrl61C3JomPhh1g/edit?usp=sharing) (tentative)
+* [Agenda](https://docs.google.com/document/d/1yMpFPntvDCBlS6XlbiR6jCXuO-xqHrl61C3JomPhh1g/edit?usp=sharing)
 * [List of Participants](https://github.com/EDIorg/workshops/wiki/List-of-participants)
 * [List of EDI Summer Fellows](https://github.com/EDIorg/workshops/wiki/List-of-EDI-summer-fellows)
 * [Logistics](https://github.com/EDIorg/workshops/wiki/Logistics)
