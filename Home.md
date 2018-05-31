@@ -10,7 +10,7 @@ List of important links:
 * [EDI Code of Conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
 * [Agenda](https://docs.google.com/document/d/1yMpFPntvDCBlS6XlbiR6jCXuO-xqHrl61C3JomPhh1g/edit?usp=sharing)
 * [List of Participants](https://github.com/EDIorg/workshops/wiki/List-of-participants)
-* [List of EDI Summer Fellows](https://github.com/EDIorg/workshops/wiki/List-of-EDI-summer-fellows)
+* [List of EDI Summer Fellows](https://github.com/EDIorg/workshops/wiki/List-of-summer-fellows)
 * [Logistics](https://github.com/EDIorg/workshops/wiki/Logistics)
 * [Workshop presentations](https://drive.google.com/drive/folders/1AmT_7a-tbWn-B6f5mgDRcxK9xUgIJfu1?usp=sharing)
 
