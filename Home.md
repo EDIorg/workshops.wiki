@@ -1,6 +1,6 @@
 EDI & LTER Workshop on “Next generation climate/hydrological data products" will be held March 12-14, 2019 at the University of New Mexico-Albuquerque.
 
-The goal of the workshop is to enhance research projects’ efficiency in archiving their data packages in accordance with the standards developed by the ecological research community.
+The goal of the workshop is to .
 
 Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu).
 
