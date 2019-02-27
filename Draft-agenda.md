@@ -1,6 +1,11 @@
-|| **Tuesday, March 12, 2019**|
-|:----------------------------:|:------------------------|
+<table>
+  <tr>
+    <td>Tuesday, March 12, 2019</td>
+  </tr>
+</table> 
+
 | 8:30 am - 12:30 pm|**Topic: Scientific use cases for sites’ met/hydro data**|
+|:----------------------------:|:------------------------|
 ||**Welcome:** Workshop agenda, goals, administrative details. (Corinna)<br>**Overview** (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li><li>RMet/hydro data in EDI (Susanne)</li></ul>**Discussion:** Scientific use cases for sites’ met/hydro data. (Susanne)<br>**Outcome:** List of scientific use cases for sites’ met/hydro data <br>(parameters, resolution, units).|
 |12:30 - 1:30 pm| **Lunch on your own**|
 |1:30 - 5:30 pm| **Topic: EDI L1 met/hydro data standard**|
