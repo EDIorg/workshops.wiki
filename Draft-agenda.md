@@ -2,7 +2,11 @@
   <tr>
     <td>Tuesday, March 12, 2019</td>
   </tr>
-</table> 
+  <tr>
+    <td>8:30 am - 12:30 pm</td>
+    <td><strong>Topic: Scientific use cases for sites’ met/hydro data</strong></td>
+  </tr>
+</table>
 
 | 8:30 am - 12:30 pm|**Topic: Scientific use cases for sites’ met/hydro data**|
 |:----------------------------:|:------------------------|
