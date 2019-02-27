@@ -10,7 +10,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>Welcome:</strong> Workshop agenda, goals, administrative details. (Corinna)<br><strong>Overview</strong> (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li><li>RMet/hydro data in EDI (Susanne)</li></ul><strong>Discussion:</strong> Scientific use cases for sites’ met/hydro data. (Susanne)<br><strong>Outcome:</strong> List of scientific use cases for sites’ met/hydro data <br>(parameters, resolution, units).
+    <td><strong>Welcome:</strong> Workshop agenda, goals, administrative details. (Corinna)<br><strong>Overview</strong> (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li><li>Met/hydro data in EDI (Susanne)</li></ul><strong>Discussion:</strong> Scientific use cases for sites’ met/hydro data. (Susanne)<br><strong>Outcome:</strong> List of scientific use cases for sites’ met/hydro data <br>(parameters, resolution, units).
    </td>
  </tr>
  <tr>
