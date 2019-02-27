@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td>Tuesday, March 12, 2019</td>
+    <td><strong>Tuesday, March 12, 2019</strong></td>
   </tr>
 </table>
 <table>
