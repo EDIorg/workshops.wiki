@@ -11,12 +11,19 @@
   <tr>
     <td></td>
     <td><strong>Welcome:</strong> Workshop agenda, goals, administrative details. (Corinna)<br><strong>Overview</strong> (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li><li>RMet/hydro data in EDI (Susanne)</li></ul><strong>Discussion:</strong> Scientific use cases for sites’ met/hydro data. (Susanne)<br><strong>Outcome:</strong> List of scientific use cases for sites’ met/hydro data <br>(parameters, resolution, units).
-</td>
+   </td>
+ </tr>
+ <tr>
+    <td>12:30 pm - 1:30 pm</td>
+    <td><strong>Lunch on your</strong></td>
   </tr>
+ <tr>
+    <td>1:30 pm - 5:30 pm</td>
+    <td><strong>Topic: EDI L1 met/hydro data standard</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><strong>Overview:</strong> Common data formats as used by NCEI, CUAHSI, USGS. (Wade)<br><strong>Discussion:</strong> How best harmonize data in EDI to a level 1 (L1) standard <br>under consideration of scientific use cases and common data formats. (Wade)<br><strong>Outcome:</strong> Decide on EDI L1 met/hydro data standard.
+   </td>
+ </tr>
 </table>
-
-||<br>**Overview** (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li><li>RMet/hydro data in EDI (Susanne)</li></ul>**Discussion:** Scientific use cases for sites’ met/hydro data. (Susanne)<br>**Outcome:** List of scientific use cases for sites’ met/hydro data <br>(parameters, resolution, units).|
-|:----------------------------:|:------------------------|
-|12:30 - 1:30 pm| **Lunch on your own**|
-|1:30 - 5:30 pm| **Topic: EDI L1 met/hydro data standard**|
-||**Overview:** Common data formats as used by NCEI, CUAHSI, USGS. (Wade)<br>**Discussion:** How best harmonize data in EDI to a level 1 (L1) standard <br>under consideration of scientific use cases and common data formats. (Wade)<br>**Outcome:** Decide on EDI L1 met/hydro data standard|
