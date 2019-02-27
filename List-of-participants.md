@@ -9,7 +9,7 @@
 |Kristofer Hall|Sevilleta LTER (SEV)|khall001@unm.edu|
 |Donald Henshaw|Andrews Forest LTER (AND)|don.henshaw@oregonstate.edu|
 |David Hondula|Central Arizona – Phoenix LTER (CAP)|david.hondula@gmail.com|
-|Margaret O'Brien|EDI/Santa Barbara Coastal LTER (SBC)/EDI|margaret.obrien@ucsb.edu|
+|Margaret O'Brien|EDI/Santa Barbara Coastal LTER (SBC)|margaret.obrien@ucsb.edu|
 |Suzanne Remillard|Andrews Forest LTER (AND)|suzanne.remillard@oregonstate.edu|
 |Richard Rushforth|Central Arizona – Phoenix LTER (CAP)|richard.rushforth@nau.edu|
 |Lindsey Rustad|Forest Service Northern Research Station|lrustad@fs.fed.us|
