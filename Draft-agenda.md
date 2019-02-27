@@ -5,7 +5,7 @@
 </table>
 <table>
   <tr>
-    <td nowrap>8:30 am - 12:30 pm</td>
+    <td>8:30 am - 12:30 pm </td>
     <td><strong>Topic: Scientific use cases for sites’ met/hydro data</strong></td>
   </tr>
   <tr>
