@@ -17,4 +17,3 @@
 |Kristin Vanderbilt|EDI/Florida Coastal Everglades LTER (FCE)|krvander@fiu.edu|
 |Yang Xia|Konza Prairie LTER (KNZ)|yangx@ksu.edu|
 
-
