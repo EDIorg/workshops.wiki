@@ -5,7 +5,7 @@
 </table>
 <table>
   <tr>
-    <td>8:30 am - 12:30 pm nowrap</td>
+    <td nowrap>8:30 am - 12:30 pm</td>
     <td><strong>Topic: Scientific use cases for sites’ met/hydro data</strong></td>
   </tr>
   <tr>
@@ -14,11 +14,11 @@
    </td>
  </tr>
  <tr>
-    <td>12:30 pm - 1:30 pm nowrap</td>
+    <td nowrap>12:30 pm - 1:30 pm</td>
     <td><strong>Lunch on your</strong></td>
   </tr>
  <tr>
-    <td>1:30 pm - 5:30 pm nowrap</td>
+    <td nowrap>1:30 pm - 5:30 pm</td>
     <td><strong>Topic: EDI L1 met/hydro data standard</strong></td>
   </tr>
   <tr>
