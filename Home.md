@@ -9,5 +9,5 @@ List of important links:
 * [Agenda](https://docs.google.com/document/d/1difCdJlHIJMus0BPgSjAtX2IwA9cYcses-7qNSwB5iI/edit?usp=sharing)
 * [List of Participants](https://github.com/EDIorg/workshops/wiki/List-of-participants)
 * [Logistics](https://github.com/EDIorg/workshops/wiki/Logistics)
-* [Workshop presentations](https://drive.google.com/drive/folders/1AmT_7a-tbWn-B6f5mgDRcxK9xUgIJfu1?usp=sharing)
+* [Workshop presentations](https://drive.google.com/drive/folders/1DaJNK0HycWVMyA5p4hTLwERlUhAsb6um?ths=true)
 * [EDI Code of Conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
