@@ -71,18 +71,12 @@
 <table>
   <tr>
     <td>8:30 am - 12:30 pm </td>
-    <td><strong>Topic 1: Vocabularies and Topic 2: Additional L2 data products</strong></td>
+    <td><strong>Topic: Breakouts</strong></td>
   </tr>
   <tr>
     <td></td>
-    <td><strong>Overview:</strong> Vocabularies for met/hydro data (climDB, LTER, AMS, ENVO, CF, EnvThes, ODM, NCEI). (Margaret)<br><strong>Discussion</strong>Where and why are vocabularies used, potential adoption. (Margaret)
-<strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
-   </td>
- </tr>
-<tr>
-    <td></td>
-    <td><strong>Overview:</strong> Vocabularies for met/hydro data (climDB, LTER, AMS, ENVO, CF, EnvThes, ODM, NCEI). (Margaret)<br><strong>Discussion:</strong>Where and why are vocabularies used, potential adoption. (Margaret)
-<strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
+    <td><ul><li>Write documentation for data format and vocabulary (data model).</li><li>Write best practices for converting site data (L0) to L1 standard.</li><li>Finish semantic mapping</li></ul>
+<strong>Outcome:</strong> Example scripts, documentation for L1 model. Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
    </td>
  </tr>
  <tr>
