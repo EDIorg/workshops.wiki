@@ -15,7 +15,7 @@
  </tr>
  <tr>
     <td nowrap>12:30 pm - 1:30 pm</td>
-    <td><strong>Lunch on your</strong></td>
+    <td><strong>Lunch on your own</strong></td>
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:30 pm</td>
@@ -23,7 +23,8 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>Overview:</strong> Common data formats as used by NCEI, CUAHSI, USGS. (Wade)<br><strong>Discussion:</strong> How best harmonize data in EDI to a level 1 (L1) standard <br>under consideration of scientific use cases and common data formats. (Wade)<br><strong>Outcome:</strong> Decide on EDI L1 met/hydro data standard.
+    <td><strong>Overview:</strong> Features of formats used by NCEI, CUAHSI, USGS, ClimDB. (Wade)
+<br><strong>Discussion:</strong> How best harmonize data in EDI to a level 1 (L1) standard <br>under consideration of scientific use cases and common data formats. (Wade)<br><strong>Outcome:</strong> Decide on ideal EDI L1 met/hydro data model.
    </td>
  </tr>
 </table>
