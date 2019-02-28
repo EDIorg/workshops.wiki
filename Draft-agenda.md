@@ -76,7 +76,7 @@
   <tr>
     <td></td>
     <td><ul><li>Write documentation for data format and vocabulary (data model).</li><li>Write best practices for converting site data (L0) to L1 standard.</li><li>Finish semantic mapping</li></ul>
-<strong>Outcome:</strong> Example scripts, documentation for L1 model. Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
+<strong>Outcome:</strong> Example scripts, documentation for L1 model.
    </td>
  </tr>
  <tr>
@@ -85,12 +85,11 @@
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:30 pm</td>
-    <td><strong>Topic: EDI L1 met/hydro data standard</strong></td>
+    <td><strong>Topic: Wrap up</strong></td>
   </tr>
   <tr>
     <td></td>
-    <td><strong>Overview:</strong> Aggregated (level 2, L2) data products in climDB/hydroDB (Don, Suzanne).
-<br><strong>Discussion:</strong> Useful L2 data products that could be derived from L1 data (Don, Suzanne)<br><strong>Outcome:</strong> Roadmap for EDI to provide L2 data products.
+    <td><strong>Discussion:</strong> Continue from morning as needed<br>Discussions: Next action items.
    </td>
  </tr>
 </table>
