@@ -89,7 +89,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>Discussion:</strong> Continue from morning as needed<br>Discussions: Next action items.
+    <td><i>Continue from morning as needed</i><br><strong>Discussion:</strong> Next action items.
    </td>
  </tr>
 </table>
