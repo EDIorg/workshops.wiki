@@ -19,7 +19,7 @@
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:30 pm</td>
-    <td><strong>Topic: EDI L1 met/hydro data standard</strong></td>
+    <td><strong>Topic: EDI L1 met/hydro data model</strong></td>
   </tr>
   <tr>
     <td></td>
@@ -56,12 +56,12 @@
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:30 pm</td>
-    <td><strong>Topic: EDI L1 met/hydro data standard</strong></td>
+    <td><strong>Topic: Conversion to L1</strong></td>
   </tr>
   <tr>
     <td></td>
-    <td><strong>Overview:</strong>
-<br><strong>Discussion:</strong> <br><strong>Outcome:</strong>
+    <td><strong>Overview: Use of the GCE toolbox for data conversion. (Wade)</strong>
+<br><strong>Discussion: Examples of converting site (L0) data to EDI standard (L1) and develop workflow. (Wade)</strong> <br><strong>Outcome:</strong>
    </td>
  </tr>
 </table>
