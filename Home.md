@@ -6,7 +6,7 @@ Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu).
 
 List of important links:
 
-* [Agenda](https://docs.google.com/document/d/1difCdJlHIJMus0BPgSjAtX2IwA9cYcses-7qNSwB5iI/edit?usp=sharing)
+* [Agenda](https://github.com/EDIorg/workshops/wiki/draft_agenda)
 * [List of Participants](https://github.com/EDIorg/workshops/wiki/List-of-participants)
 * [Logistics](https://github.com/EDIorg/workshops/wiki/Logistics)
 * [Workshop presentations](https://drive.google.com/drive/folders/1DaJNK0HycWVMyA5p4hTLwERlUhAsb6um?ths=true)
