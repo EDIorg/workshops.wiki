@@ -46,7 +46,42 @@
  </tr>
 <tr>
     <td></td>
+    <td><strong>Overview:</strong> Aggregated (level 2, L2) data products in climDB/hydroDB. (Don, Suzanne)<br><strong>Discussion:</strong>Useful L2 data products that could be derived from L1 data. (Don, Suzanne)
+<strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Roadmap for EDI to provide L2 data products.
+   </td>
+ </tr>
+ <tr>
+    <td nowrap>12:30 pm - 1:30 pm</td>
+    <td><strong>Lunch on your own</strong></td>
+  </tr>
+ <tr>
+    <td nowrap>1:30 pm - 5:30 pm</td>
+    <td><strong>Topic: EDI L1 met/hydro data standard</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><strong>Overview:</strong>
+<br><strong>Discussion:</strong> <br><strong>Outcome:</strong>
+   </td>
+ </tr>
+</table>
+    <td><strong>Thursday, March 14, 2019</strong></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td>8:30 am - 12:30 pm </td>
+    <td><strong>Topic 1: Vocabularies and Topic 2: Additional L2 data products</strong></td>
+  </tr>
+  <tr>
+    <td></td>
     <td><strong>Overview:</strong> Vocabularies for met/hydro data (climDB, LTER, AMS, ENVO, CF, EnvThes, ODM, NCEI). (Margaret)<br><strong>Discussion</strong>Where and why are vocabularies used, potential adoption. (Margaret)
+<strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
+   </td>
+ </tr>
+<tr>
+    <td></td>
+    <td><strong>Overview:</strong> Vocabularies for met/hydro data (climDB, LTER, AMS, ENVO, CF, EnvThes, ODM, NCEI). (Margaret)<br><strong>Discussion:</strong>Where and why are vocabularies used, potential adoption. (Margaret)
 <strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
    </td>
  </tr>
