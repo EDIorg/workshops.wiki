@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td><strong>Tuesday, 12 March 2019:   Decide on ideal EDI L1 met/hydro data model</strong></td>
+    <td><strong>Tuesday, 12 March 2019:   "Decide on ideal EDI L1 met/hydro data model"</strong></td>
   </tr>
 </table>
 <table>
@@ -22,16 +22,12 @@
 
 <table>
   <tr>
-    <td><strong>Wednesday, March 13, 2019</strong></td>
+    <td><strong>Wednesday, March 13, 2019:   "Vocabularies" & "Additional L2 data products"</stro</strong></td>
   </tr>
 </table>
 <table>
   <tr>
-    <td>8:30 am - 12:30 pm </td>
-    <td><strong>Topic 1: Vocabularies and Topic 2: Additional L2 data products</strong></td>
-  </tr>
-  <tr>
-    <td></td>
+    <td><strong>8:30 am - 12:30 pm</strong></td>
     <td><strong>Overview:</strong> Vocabularies for met/hydro data (climDB, LTER, AMS, ENVO, CF, EnvThes, ODM, NCEI). (Margaret)<br><strong>Discussion</strong>Where and why are vocabularies used, potential adoption. (Margaret)
 <strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
    </td>
