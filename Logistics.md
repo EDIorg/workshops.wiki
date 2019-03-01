@@ -2,7 +2,7 @@
 
 **Dates:** Tuesday March 12 (08:30 am) through Thursday March 14 (5:30 pm) 2019
 
-**Workshop location:** [CERIA building, University of New Mexico, Albuquerque, NM](https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.0832803,-106.6228401,465m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x87220b5a2481f1bd:0x7777c7361d5ed347!2sThe+University+of+New+Mexico!8m2!3d35.0843187!4d-106.6197812!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358)
+**Workshop location:** [CERIA building, University of New Mexico, Albuquerque, NM](https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.083279,-106.6393454,14z/data=!4m12!1m6!3m5!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!2sMuseum+of+Southwestern+Biology!8m2!3d35.0832803!4d-106.6218358!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358)
 
 **Hotel location:** [Hyatt Uptown Hotel, 6901 Arvada Ave NE, Albuquerque, NM 87110
 ](https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.0832803,-106.6228401,465m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x87220b5a2481f1bd:0x7777c7361d5ed347!2sThe+University+of+New+Mexico!8m2!3d35.0843187!4d-106.6197812!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358)
