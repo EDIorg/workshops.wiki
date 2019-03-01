@@ -37,11 +37,8 @@
 <br><strong>Discussion:</strong>  Examples of converting site (L0) data to EDI standard (L1) and develop workflow. (Wade)<br><strong><i>Outcome: Develop workflow for data conversion from L0 to L1</i></strong>
    </td>
  </tr>
-</table>
-    <td><strong>Thu 14 March 2019:   "Breakouts" & "Wrapup"</strong></td>
+    <td><strong>Thu 14 March 2019</strong></td><td><strong>"Breakouts" & "Wrapup"</strong></td>
   </tr>
-</table>
-<table>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
     <td><strong>Breakouts:</strong><ul><li>Write documentation for data format and vocabulary (data model).</li><li>Write best practices for converting site data (L0) to L1 standard.</li><li>Finish semantic mapping.</li></ul>
@@ -58,7 +55,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><i>Continue from morning as needed</i><br><strong>Discussion:</strong> Next action items.<br><strong><i>Next action itmes.</i></strong>
+    <td><strong>Discussion:</strong> Continue from morning as needed & next action items.<br><strong><i>Outcome: Next action itmes.</i></strong>
    </td>
  </tr>
 </table>
