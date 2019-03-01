@@ -19,15 +19,14 @@
    </td>
  </tr>
 </table>
-
 <table>
   <tr>
-    <td><strong>Wednesday, March 13, 2019:   "Vocabularies" & "Additional L2 data products"</stro</strong></td>
+    <td><strong>Wednesday, March 13, 2019:   "Vocabularies", "Additional L2 data products" & "Conversion to L1"</strong></td>
   </tr>
 </table>
 <table>
   <tr>
-    <td><strong>8:30 am - 12:30 pm</strong></td>
+    <td nowrap><strong>8:30 am - 12:30 pm</strong></td>
     <td><strong>Overview:</strong> Vocabularies for met/hydro data (climDB, LTER, AMS, ENVO, CF, EnvThes, ODM, NCEI). (Margaret)<br><strong>Discussion</strong>Where and why are vocabularies used, potential adoption. (Margaret)
 <strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><strong>Outcome:</strong> Candidate vocabulary for L1 data, rules for choices.
    </td>
@@ -42,27 +41,19 @@
     <td nowrap>12:30 pm - 1:30 pm</td>
     <td><strong>Lunch on your own</strong></td>
   </tr>
- <tr>
-    <td nowrap>1:30 pm - 5:30 pm</td>
-    <td><strong>Topic: Conversion to L1</strong></td>
-  </tr>
   <tr>
-    <td></td>
-    <td><strong>Overview: Use of the GCE toolbox for data conversion. (Wade)</strong>
-<br><strong>Discussion: Examples of converting site (L0) data to EDI standard (L1) and develop workflow. (Wade)</strong> <br><strong>Outcome:</strong>
+    <td nowrap>1:30 pm - 5:30 pm</td>
+    <td><strong>Overview:</strong> Use of the GCE toolbox for data conversion. (Wade)
+<br><strong>Discussion:</strong>  Examples of converting site (L0) data to EDI standard (L1) and develop workflow. (Wade)<br><strong>Outcome:</strong>
    </td>
  </tr>
 </table>
-    <td><strong>Thursday, March 14, 2019</strong></td>
+    <td><strong>Thursday, March 14, 2019:   "Breakouts" & "Wrapup"</strong></td>
   </tr>
 </table>
 <table>
   <tr>
-    <td>8:30 am - 12:30 pm </td>
-    <td><strong>Topic: Breakouts</strong></td>
-  </tr>
-  <tr>
-    <td></td>
+    <td nowrap><strong>8:30 am - 12:30 pm</strong></td>
     <td><ul><li>Write documentation for data format and vocabulary (data model).</li><li>Write best practices for converting site data (L0) to L1 standard.</li><li>Finish semantic mapping</li></ul>
 <strong>Outcome:</strong> Example scripts, documentation for L1 model.
    </td>
