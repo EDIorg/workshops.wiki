@@ -5,7 +5,7 @@
 **Workshop location:** [CERIA building, University of New Mexico, 302 Yale Blvd NE, Albuquerque, NM](https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.083279,-106.6393454,14z/data=!4m12!1m6!3m5!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!2sMuseum+of+Southwestern+Biology!8m2!3d35.0832803!4d-106.6218358!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358)
 
 **Hotel location:** [Hyatt Uptown Hotel, 6901 Arvada Ave NE, Albuquerque, NM 87110
-](https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.0832803,-106.6228401,465m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x87220b5a2481f1bd:0x7777c7361d5ed347!2sThe+University+of+New+Mexico!8m2!3d35.0843187!4d-106.6197812!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358)
+](https://www.google.com/maps/place/Hyatt+Place+Albuquerque%2FUptown/@35.1048992,-106.5696602,17z/data=!3m1!4b1!4m5!3m4!1s0x87220ace57fd3a51:0xd2e0d79ab3fe3edc!8m2!3d35.1048992!4d-106.5674715)
 ### Transportation
 
 **Travel to Albuquerque, NM:** Your travel arrangements have been coordinated and finalized by Carol Jenkins-Espinosa; you should have already received all travel details in a separate email. If you have any remaining travel questions, please contact Carol at carol.jenkins@wisc.edu.
