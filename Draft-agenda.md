@@ -14,7 +14,7 @@
   </tr>
  <tr>
     <td nowrap><strong>1:30 pm - 5:30 pm</strong></td>
-    <td><strong>Overview:</strong> Features of formats used by NCEI, CUAHSI, USGS, ClimDB. (Wade)
+    <td><strong>Overview:</strong> Features of formats used by CUAHSI, USGS, ClimDB, NCEI. (Wade)
 <br><strong>Discussion:</strong> How best harmonize data in EDI to a level 1 (L1) model?(Wade)<br><i><strong>Outcome: Decide on ideal EDI L1 met/hydro data model.</strong></i>
    </td>
  </tr>
