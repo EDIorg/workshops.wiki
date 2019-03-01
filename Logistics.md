@@ -20,7 +20,7 @@
 
 **Hotel check-in:** A block of rooms have been reserved for workshop participants, and participant names have been provided to the hotel. Please notify the hotel that you are part of the Environmental Data Initiative workshop upon check-in to verify that you are receiving a room from this block. Hotel information may be obtained [here](https://albuquerqueuptown.place.hyatt.com/en/hotel/home.html).
 
-**Workshop check-in:** Please plan to arrive at 08:00 to enable a prompt start time at 08:30. Name badges and wireless access information will be distributed during check-in. Checkout the workshop agenda for more details.
+**Workshop:** Please plan to arrive a little before 08:30 am to enable start time at 08:30. Wireless access information will be available.
 
 ### Meals and other related activities
 
