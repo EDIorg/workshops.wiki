@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td><strong>Tue 12 March 2019:   "Decide on ideal EDI L1 met/hydro data model"</strong></td>
+    <td><strong>Tue 12 March 2019   "Decide on ideal EDI L1 met/hydro data model"</strong></td>
   </tr>
 </table>
 <table>
