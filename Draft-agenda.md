@@ -21,7 +21,7 @@
 </table>
 <table>
   <tr>
-    <td><strong>Wednesday, March 13, 2019:   "Vocabularies", "Additional L2 data products" & "Conversion to L1"</strong></td>
+    <td><strong>Wednesday, 13 March 2019:   "Vocabularies", "Additional L2 data products" & "Conversion to L1"</strong></td>
   </tr>
 </table>
 <table>
