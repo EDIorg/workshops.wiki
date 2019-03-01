@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td nowrap><strong>8:30 am - 12:30 pm</strong></td>
-    <td nowrap><strong>Welcome:</strong> Workshop agenda, goals, administrative details. (Corinna)<br><strong>Overview</strong> (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li><li> Met/hydro data in EDI (Susanne)</li></ul><strong>Discussion:</strong> Scientific use cases for met/hydro data. What kind of analyses, tools, models do people want to use? (Susanne)<br><strong><i>Outcome: List of scientific use cases for met/hydro data (parameters, resolution, units).</i></strong> 
+    <td><strong>Welcome:</strong> Workshop agenda, goals, administrative details. (Corinna)<br><strong>Overview</strong> (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li><li> Met/hydro data in EDI (Susanne)</li></ul><strong>Discussion:</strong> Scientific use cases for met/hydro data (parameters, resolution, units). What kind of analyses, tools, models do people want to use? (Susanne)<br><strong><i>Outcome: List of scientific use cases for met/hydro data.</i></strong> 
    </td>
  </tr>
  <tr>
