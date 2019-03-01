@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td><strong>Tuesday, 12 March 2019:   "Decide on ideal EDI L1 met/hydro data model"</strong></td>
+    <td><strong>Tue 12 March 2019:   "Decide on ideal EDI L1 met/hydro data model"</strong></td>
   </tr>
 </table>
 <table>
@@ -21,7 +21,7 @@
 </table>
 <table>
   <tr>
-    <td nowrap><strong>Wednesday, 13 March 2019:   "Vocabularies", "Additional L2 data products" & "Conversion to L1"</strong></td>
+    <td nowrap><strong>Wed 13 March 2019:   "Vocabularies", "Additional L2 data products" & "Conversion to L1"</strong></td>
   </tr>
 </table>
 <table>
@@ -48,7 +48,7 @@
    </td>
  </tr>
 </table>
-    <td><strong>Thursday, March 14, 2019:   "Breakouts" & "Wrapup"</strong></td>
+    <td><strong>Thu 14 March 2019:   "Breakouts" & "Wrapup"</strong></td>
   </tr>
 </table>
 <table>
