@@ -11,7 +11,7 @@
 |David Hondula|Central Arizona – Phoenix LTER (CAP)|david.hondula@gmail.com|
 |Margaret O'Brien|EDI/Santa Barbara Coastal LTER (SBC)|margaret.obrien@ucsb.edu|
 |Suzanne Remillard|Andrews Forest LTER (AND)|suzanne.remillard@oregonstate.edu|
-|Richard Rushforth|Central Arizona – Phoenix LTER (CAP)|richard.rushforth@nau.edu|
+|Richard Rushforth|Northern Arizona University|richard.rushforth@nau.edu|
 |Lindsey Rustad|Forest Service Northern Research Station|lrustad@fs.fed.us|
 |Wade Sheldon|Georgia Coastal Ecosystems LTER (GCE)|sheldon@uga.edu|
 |Kristin Vanderbilt|EDI/Florida Coastal Everglades LTER (FCE)|krvander@fiu.edu|
