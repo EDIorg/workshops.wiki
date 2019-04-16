@@ -1,6 +1,4 @@
-EDI, LTER and FS Workshop on “Next generation climate/hydrological data products" will be held March 12-14, 2019 at the University of New Mexico-Albuquerque.
-
-**We have a dinner reservation for the Elephant Bar at 6.45pm (2240 Louisiana Blvd NE).**
+EDI, LTER and FS Workshop on “Next generation climate/hydrological data products" will be held March 12-14, 2019 at the University of New Mexico in Albuquerque, NM.
 
 The goal of the workshop is to harmonize weather, climate and hydrological data for archiving.
 
