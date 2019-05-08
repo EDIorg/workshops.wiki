@@ -11,7 +11,7 @@
 |Georgia Titcomb|EDI fellow: Sagehen Creek Field Station|georgiatitcomb@googlemail.com|
 |Greg Maurer|Jornada Basin LTER|gregmaurer@berkeley.edu|
 |Alesia Hallmark|Sevilleta LTER|alesiahallmark@unm.edu|
-|Sylvia Kim|UCSB, Iglesias-Rodriguez Lab and SB Coastal LTER|sylvia.kim@ucsb.edu|
-|Samantha Thomas|EPSCoR MAPS project:microbiomes across the state of Kansas, including KONZA LTER|sgthomas@ku.edu|
+|Sylvia Kim|UCSB|sylvia.kim@ucsb.edu|
+|Samantha Thomas|EPSCoR MAPS project|sgthomas@ku.edu|
 |Susanne Grossman-Clarke|UW-Madison/EDI|grossmanclar@wisc.edu|
 |Colin Smith|UW-Madison/EDI|csmith@wisc.edu|
