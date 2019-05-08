@@ -7,7 +7,7 @@
 |Amalia Handler|EDI fellow: Flathead Lake Biological Station|amhandle@asu.edu|
 |Katherine Le|EDI fellow: Lacawac Sanctuary and Biological Field Station|katherinele@ucsb.edu|
 |Maureen Lynch|EDI fellow: Adirondack Ecological Center|maureen.a.lynch@stonybrook.edu|
-|Katherine Qi|EDI fellow: Northeast U.S. Shelf Long-term Ecological Research (NES-LTER)|klqi@ucsd.edu|
+|Katherine Qi|EDI fellow: NES-LTER|klqi@ucsd.edu|
 |Georgia Titcomb|EDI fellow: Sagehen Creek Field Station|georgiatitcomb@googlemail.com|
 |Greg Maurer|Jornada Basin LTER|gregmaurer@berkeley.edu|
 |Alesia Hallmark|Sevilleta LTER|alesiahallmark@unm.edu|
