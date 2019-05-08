@@ -1,6 +1,6 @@
 ### Where and when
 
-**Dates:** Tuesday March 12 (08:30 am) through Thursday March 14 (5:30 pm) 2019
+**Dates:** Tuesday June 3 (08:30 am) through Thursday june 6 (5:00 pm) 2019
 
 **Workshop location:** [CERIA building, University of New Mexico, 302 Yale Blvd NE, Albuquerque, NM](https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.083279,-106.6393454,14z/data=!4m12!1m6!3m5!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!2sMuseum+of+Southwestern+Biology!8m2!3d35.0832803!4d-106.6218358!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358)
 
