@@ -5,7 +5,7 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Welcome and Introduction to EDI</strong><br><ul><li>Personal introductions and workshop agenda review.</li><li>Orientation to computer workspaces.</li></ul><strong>Presentations</strong><br><ul><li>“5 phases of data publishing.” (Colin)</li><li>“Formatting and cleaning data.” (Susanne)</li>
+    <td><strong>Welcome and Introduction to EDI</strong><br><ul><li>Personal introductions and workshop agenda review.</li><li>Orientation to computer workspaces.</li></ul><strong>Presentations</strong><br><ul><li><i>“5 phases of data publishing.”</i> (Colin)</li><li><i>“Formatting and cleaning data.”</i> (Susanne)</li>
    </td>
  </tr>
  <tr>
@@ -21,10 +21,10 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Presentation:</strong> "What are metadata and structured metadata” (Colin)
+    <td><strong>Presentation:</strong> <i>"What are metadata and structured metadata”</i> (Colin)
 <br><strong>Hands-on:</strong> Edit/refine metadata in the EDI template.
 <br>
-<br><strong>Presentation:</strong>  “Make metadata with the EMLassemblyline” (Susanne)<br><strong>Hands-on:</strong> Creating EML using “EMLassemblyline”.
+<br><strong>Presentation:</strong> <i>“Make metadata with the EMLassemblyline”</i> (Susanne)<br><strong>Hands-on:</strong> Creating EML using “EMLassemblyline”.
    </td>
  </tr>
  <tr>
@@ -39,7 +39,7 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Presentation:</strong> “Overview of the EDI data repository and data portal (and how to use it for publishing data)” (Colin)<br><strong>Hands-on:</strong> Upload data and metadata to the EDI Data Repository.   </td>
+    <td><strong>Presentation:</strong> <i>“Overview of the EDI data repository and data portal (and how to use it for publishing data)”</i> (Colin)<br><strong>Hands-on:</strong> Upload data and metadata to the EDI Data Repository.   </td>
  </tr>
  <tr>
     <td nowrap>12:30 pm - 1:30 pm</td>
