@@ -13,8 +13,7 @@
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:30 pm</td>
-    <td><strong>Overview:</strong> Features of formats used by CUAHSI, USGS, ClimDB, NCEI. (Wade)
-<br><strong>Discussion:</strong> How best harmonize data in EDI to a level 1 (L1) model?(Wade)<br><i><strong>Outcome: Decide on ideal EDI L1 met/hydro data model.</strong></i>
+    <td><strong>Hands-on:</strong>Formatting and cleaning data.<br><strong>Group discussion:</strong> Data set problems and solutions.
    </td>
  </tr>
   <tr>
