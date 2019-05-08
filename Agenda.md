@@ -30,12 +30,11 @@
     <td nowrap>12:30 pm - 1:30 pm</td><td>Lunch on your own</td>
   </tr>
   <tr>
-    <td nowrap>1:30 pm - 5:30 pm</td>
-    <td><strong>Overview:</strong> Use of the GCE toolbox for data conversion. (Wade)
-<br><strong>Discussion:</strong>  Examples of converting site (L0) data to EDI standard (L1) and develop workflow. (Wade)<br><strong><i>Outcome: Develop workflow for data conversion from L0 to L1</i></strong>
+    <td nowrap>1:30 pm - 5:00 pm</td>
+    <td><strong>Continued hands-on:</strong> Creating EML using “EMLassemblyline”
    </td>
  </tr>
-    <td><strong>Thu 6 June 2019</strong></td><td><strong>"Breakouts" & "Wrapup"</strong></td>
+    <td><strong>Thu 6 June 2019</strong></td><td><strong> Publishing data in the EDI repository</strong></td>
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
