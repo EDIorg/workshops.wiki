@@ -46,10 +46,6 @@
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:00 pm</td>
-    <td><strong>Topic: Wrap up</strong></td>
-  </tr>
-  <tr>
-    <td></td>
     <td><strong>Hands-on:</strong> Upload data (continued).<br><strong>Presentation:</strong> “Using data packages in the EDI repository” (Colin)<br><strong>Wrap up</strong>
    </td>
  </tr>
