@@ -5,7 +5,7 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Welcome and Introduction to EDI</strong><br><ul><li>Personal introductions and workshop agenda review.</li><li>Orientation to computer workspaces.</li></ul><strong>Presentations</strong><br><ul><li>“5 phases of data publishing.” (Colin)</li><li>“Formatting and cleaning data.” (Susanne)
+    <td><strong>Welcome and Introduction to EDI</strong><br><ul><li>Personal introductions and workshop agenda review.</li><li>Orientation to computer workspaces.</li></ul><strong>Presentations</strong><br><ul><li>“5 phases of data publishing.” (Colin)</li><li>“Formatting and cleaning data.” (Susanne)</li>
    </td>
  </tr>
  <tr>
@@ -23,6 +23,7 @@
     <td nowrap>8:30 am - 12:30 pm</td>
     <td><strong>Presentation:</strong> "What are metadata and structured metadata” (Colin)
 <br><strong>Hands-on:</strong> Edit/refine metadata in the EDI template.
+<br>
 <br><strong>Presentation:</strong>  “Make metadata with the EMLassemblyline” (Susanne)<br><strong>Hands-on:</strong> Creating EML using “EMLassemblyline”.
    </td>
  </tr>
@@ -46,7 +47,7 @@
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:00 pm</td>
-    <td><strong>Hands-on:</strong> Upload data (continued).<br><strong>Presentation:</strong> “Using data packages in the EDI repository” (Colin)<br><strong>Wrap up</strong>
+    <td><strong>Hands-on:</strong> Upload data (continued).<br><strong>Presentation:</strong> “Using data packages in the EDI repository” (Colin)<br><br><strong>Wrap up</strong>
    </td>
  </tr>
 </table>
