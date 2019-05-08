@@ -1,8 +1,8 @@
 | Participants    | Organization  | Email |
 |:----------------|:-------------:|:-----:|
-|Sven Bohm       |Kellogg Biological Station LTER (KBS) |bohms@msu.edu|
-|Andrew Brooks   |Mo’orea Coral Reef LTER (MCR)|andy.brooks@ucsb.edu|
-|Renée Brown|McMurdo Dry Valleys LTER (MCM)|rfbrown@unm.edu|
+|Vanessa Bailey   |EDI fellow with  |vanessajbailey@gmail.com|
+|Alexis Garretson |EDI fellow with  |alexis@garretson.net|
+|CraigGarzella    |EDI fellow with  |craig.garzella@valpo.edu|
 |Julien Brun|UCSB LTER NCO|brun@nceas.ucsb.edu|
 |Corinna Gries|EDI/North Temperate Lakes LTER (NTL)|cgries@wisc.edu|
 |Susanne Grossman-Clarke|UW-Madison/EDI|grossmanclar@wisc.edu|
