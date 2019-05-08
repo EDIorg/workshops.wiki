@@ -10,4 +10,4 @@ List of important links:
 * [Workshop presentations](https://drive.google.com/drive/folders/1x1Iz1lxpRWFf8P0YBbhpqgVBex368nzX?ths=true)
 * <a href="https://drive.google.com/drive/folders/1x1Iz1lxpRWFf8P0YBbhpqgVBex368nzX?ths=true" target="_blank">test</a> 
 * [EDI Code of Conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
-* <p>This is <a href="https://environmentaldatainitiative.org/events/edi-fellowship-program/" target="_blank">a link</a> that opens in a new window.</p>
+* [a link](https://environmentaldatainitiative.org/events/edi-fellowship-program/){:target="_blank"}
