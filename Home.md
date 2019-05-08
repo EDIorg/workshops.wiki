@@ -1,6 +1,6 @@
 EDI Workshop “Publishing data packages in the EDI repository” will be held June 4-6, 2019 at the University of New Mexico in Albuquerque, NM.
 
-Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu).
+Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu) with any questions.
 
 List of important links:
 
