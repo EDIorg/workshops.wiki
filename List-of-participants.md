@@ -1,8 +1,8 @@
 | Participants    | Organization  | Email |
 |:----------------|:-------------:|:-----:|
-|Vanessa Bailey   |EDI fellow with  |vanessajbailey@gmail.com|
-|Alexis Garretson |EDI fellow with  |alexis@garretson.net|
-|Craig Garzella    |EDI fellow with  |craig.garzella@valpo.edu|
+|Vanessa Bailey   |EDI fellow: Baruch Institute of Coastal Ecology and Forest Science|vanessajbailey@gmail.com|
+|Alexis Garretson |EDI fellow: Mohonk Preserve|alexis@garretson.net|
+|Craig Garzella    |EDI fellow: University of Wyoming-NPS Research Station|craig.garzella@valpo.edu|
 |Jana Gedymin Viel|EDI fellow with|jgedymin@uwm.edu|
 |Amalia Handler|EDI fellow with|amhandle@asu.edu|
 |Katherine Le|EDI fellow with|katherinele@ucsb.edu|
