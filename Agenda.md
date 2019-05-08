@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td nowrap><strong>Tue, 4 June 2019</strong></td>
-    <td><strong>"Organizing and cleaning data and metadata"</strong></td>
+    <td><strong>Organizing and cleaning data and metadata</strong></td>
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
@@ -13,11 +13,11 @@
   </tr>
  <tr>
     <td nowrap>1:30 pm - 5:30 pm</td>
-    <td><strong>Hands-on:</strong>Formatting and cleaning data.<br><strong>Group discussion:</strong> Data set problems and solutions.
+    <td><strong>Hands-on:</strong> Formatting and cleaning data.<br><strong>Group discussion:</strong> Data set problems and solutions.
    </td>
  </tr>
   <tr>
-    <td nowrap><strong>Wed 13 March 2019</strong></td><td><strong>"Vocabularies", "Additional L2 data products" & "Conversion to L1"</strong></td>
+    <td nowrap><strong>Wed 5 June 2019</strong></td><td><strong>Creating EML metadata</strong></td>
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
@@ -36,7 +36,7 @@
 <br><strong>Discussion:</strong>  Examples of converting site (L0) data to EDI standard (L1) and develop workflow. (Wade)<br><strong><i>Outcome: Develop workflow for data conversion from L0 to L1</i></strong>
    </td>
  </tr>
-    <td><strong>Thu 14 March 2019</strong></td><td><strong>"Breakouts" & "Wrapup"</strong></td>
+    <td><strong>Thu 6 June 2019</strong></td><td><strong>"Breakouts" & "Wrapup"</strong></td>
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
