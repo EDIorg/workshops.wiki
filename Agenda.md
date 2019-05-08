@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Presentation:</strong><ul><li> “Overview of the EDI data repository and data portal (and how to use it for publishing data)” (Colin)<br><strong>Hands-on:</strong> Upload data and metadata to the EDI Data Repository.   </td>
+    <td><strong>Presentation:</strong> “Overview of the EDI data repository and data portal (and how to use it for publishing data)” (Colin)<br><strong>Hands-on:</strong> Upload data and metadata to the EDI Data Repository.   </td>
  </tr>
  <tr>
     <td nowrap>12:30 pm - 1:30 pm</td>
@@ -50,7 +50,8 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>Discussion:</strong> Continue from morning as needed & next action items.<br><strong><i>Outcome: Next action itmes.</i></strong>
+    <td><strong>Hands-on:</strong> Upload data (continued).</td><br><strong><i>Outcome: Next action itmes.</i></strong>
+<td><strong>Presentation:</strong> “Using data packages in the EDI repository” (Colin)
    </td>
  </tr>
 </table>
