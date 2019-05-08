@@ -38,16 +38,14 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Breakouts:</strong><ul><li>Write documentation for data format and vocabulary (data model).</li><li>Write best practices for converting site data (L0) to L1 standard.</li><li>Finish semantic mapping.</li></ul>
-<strong><i>Outcome: Example scripts, documentation for L1 model.</i></strong>
-   </td>
+    <td><strong>Presentation:</strong><ul><li> “Overview of the EDI data repository and data portal (and how to use it for publishing data)” (Colin)<br><strong>Hands-on:</strong> Upload data and metadata to the EDI Data Repository.   </td>
  </tr>
  <tr>
     <td nowrap>12:30 pm - 1:30 pm</td>
     <td>Lunch on your own</td>
   </tr>
  <tr>
-    <td nowrap>1:30 pm - 5:30 pm</td>
+    <td nowrap>1:30 pm - 5:00 pm</td>
     <td><strong>Topic: Wrap up</strong></td>
   </tr>
   <tr>
