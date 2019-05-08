@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td nowrap><strong>Tue, 4 June 2019</strong></td>
-    <td><strong>Organizing and cleaning data and metadata</strong></td>
+    <td><strong>Organizing and cleaning data</strong></td>
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
