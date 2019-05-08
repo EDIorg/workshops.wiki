@@ -1,6 +1,4 @@
-EDI, LTER and FS Workshop on “Next generation climate/hydrological data products" will be held March 12-14, 2019 at the University of New Mexico in Albuquerque, NM.
-
-The goal of the workshop is to harmonize weather, climate and hydrological data for archiving.
+EDI Workshop “Publishing data packages in the EDI repository” will be held June 4-6, 2019 at the University of New Mexico in Albuquerque, NM.
 
 Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu).
 
