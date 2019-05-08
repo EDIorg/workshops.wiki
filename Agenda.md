@@ -12,7 +12,7 @@
     <td nowrap>12:30 pm - 1:30 pm</td><td>Lunch on your own</td>
   </tr>
  <tr>
-    <td nowrap>1:30 pm - 5:30 pm</td>
+    <td nowrap>1:30 pm - 5:00 pm</td>
     <td><strong>Hands-on:</strong> Formatting and cleaning data.<br><strong>Group discussion:</strong> Data set problems and solutions.
    </td>
  </tr>
@@ -21,7 +21,8 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Overview:</strong> Vocabularies for met/hydro data (climDB, LTER, AMS, ENVO, CF, EnvThes, ODM, NCEI). (Margaret)<br><strong>Discussion: </strong>Where and why are vocabularies used, potential adoption. (Margaret)
+    <td><strong>Presentation:</strong> "What are metadata and structured metadata” (Colin)
+<br><strong>Hands-on: </strong> Edit/refine metadata in the EDI template.
 <br><strong>Hands-on:</strong>  Semantic mappings between important terms. (Margaret)<br><i><strong>Outcome: Candidate vocabulary for L1 data, rules for choices.</i></strong><br><br>
 <strong>Overview:</strong> Aggregated (L2) data products in climDB/hydroDB. (Don, Suzanne)<br><strong>Discussion:</strong> Useful L2 data products that could be derived from L1 data. (Don, Suzanne)
 <br><i><strong>Outcome: Roadmap for EDI to provide L2 data products.</i></strong>
