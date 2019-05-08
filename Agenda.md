@@ -5,7 +5,7 @@
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Welcome and Introduction to EDI</strong><br><ul><li>Personal introductions and workshop agenda review.</li><li>Orientation to computer workspaces (hands-on).</li></ul><strong>Presentations</strong><br><ul><li>“5 phases of data publishing.” (Colin)</li><li>“Formatting and cleaning data.” (Susanne)
+    <td><strong>Welcome and Introduction to EDI</strong><br><ul><li>Personal introductions and workshop agenda review.</li><li>Orientation to computer workspaces.</li></ul><strong>Presentations</strong><br><ul><li>“5 phases of data publishing.” (Colin)</li><li>“Formatting and cleaning data.” (Susanne)
    </td>
  </tr>
  <tr>
