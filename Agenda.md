@@ -50,8 +50,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>Hands-on:</strong> Upload data (continued).</td><br><strong><i>Outcome: Next action itmes.</i></strong>
-<td><strong>Presentation:</strong> “Using data packages in the EDI repository” (Colin)
+    <td><strong>Hands-on:</strong> Upload data (continued).<br><strong>Presentation:</strong> “Using data packages in the EDI repository” (Colin)<br><strong>Wrap up</strong>
    </td>
  </tr>
 </table>
