@@ -1,11 +1,11 @@
 <table>
   <tr>
-    <td nowrap><strong>Tue, 12 March 2019</strong></td>
-    <td><strong>"Decide on ideal EDI L1 met/hydro data model"</strong></td>
+    <td nowrap><strong>Tue, 4 June 2019</strong></td>
+    <td><strong>" Organizing and cleaning data and metadata"</strong></td>
   </tr>
   <tr>
     <td nowrap>8:30 am - 12:30 pm</td>
-    <td><strong>Welcome:</strong> Workshop agenda, goals, administrative details. (Corinna)<br><strong>Overview</strong> (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li></ul><strong>Discussion:</strong> Scientific use cases for met/hydro data (parameters, resolution, units). What kind of analyses, tools, models do people want to use? Met/hydro data in EDI (Susanne)<br><strong><i>Outcome: List of scientific use cases for met/hydro data.</i></strong> 
+    <td><strong>Welcome:</strong> Welcome and Introduction to EDI. <br><strong>Overview</strong> (~ 20 minutes each)<ul><li>Harmonization framework (Margaret)</li><li>Review of ClimDB/HydroDB (Suzanne, Don)</li></ul><strong>Discussion:</strong> Scientific use cases for met/hydro data (parameters, resolution, units). What kind of analyses, tools, models do people want to use? Met/hydro data in EDI (Susanne)<br><strong><i>Outcome: List of scientific use cases for met/hydro data.</i></strong> 
    </td>
  </tr>
  <tr>
