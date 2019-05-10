@@ -1,11 +1,8 @@
-EDI Workshop “Publishing data packages in the EDI repository” will be held June 4-6, 2019 at the University of New Mexico in Albuquerque, NM.
+This Wiki contains general information for EDI Workshops held at the University of New Mexico in Albuquerque, NM.
 
 Contact: Susanne Grossman-Clarke (grossmanclar@wisc.edu) with any questions.
 
 List of important links:
 
-* [Agenda](https://github.com/EDIorg/workshops/wiki/Agenda)
-* [List of Participants](https://github.com/EDIorg/workshops/wiki/List-of-participants)
 * [Logistics](https://github.com/EDIorg/workshops/wiki/Logistics)
-* [Workshop presentations](https://drive.google.com/drive/folders/1x1Iz1lxpRWFf8P0YBbhpqgVBex368nzX?ths=true)
 * [EDI Code of Conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
