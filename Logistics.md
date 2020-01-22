@@ -2,6 +2,8 @@
 
 **Workshop location:** [CERIA building, University of New Mexico, 302 Yale Blvd NE, Albuquerque, NM](https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.083279,-106.6393454,14z/data=!4m12!1m6!3m5!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!2sMuseum+of+Southwestern+Biology!8m2!3d35.0832803!4d-106.6218358!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358)
 
+<a href="https://www.google.com/maps/place/Museum+of+Southwestern+Biology/@35.083279,-106.6393454,14z/data=!4m12!1m6!3m5!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!2sMuseum+of+Southwestern+Biology!8m2!3d35.0832803!4d-106.6218358!3m4!1s0x87220b5b0b4b21c9:0xc258d22bc13ed696!8m2!3d35.0832803!4d-106.6218358" target="_blank">CERIA building, University of New Mexico, 302 Yale Blvd NE, Albuquerque, NM</a>
+
 **Hotel location:** [Hyatt Uptown Hotel, 6901 Arvada Ave NE, Albuquerque, NM 87110
 ](https://www.google.com/maps/place/Hyatt+Place+Albuquerque%2FUptown/@35.1048992,-106.5696602,17z/data=!3m1!4b1!4m5!3m4!1s0x87220ace57fd3a51:0xd2e0d79ab3fe3edc!8m2!3d35.1048992!4d-106.5674715)
 ### Transportation
