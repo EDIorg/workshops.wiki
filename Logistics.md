@@ -12,11 +12,9 @@
 
 **Getting to UNM and back to the Hyatt:** You can take the Red Line bus (#766) from the [Uptown Transit Center](https://www.google.com/maps/place/U.T.C.+Bay+D/@35.1029514,-106.5734067,17z/data=!3m1!4b1!4m5!3m4!1s0x87220ad02fe75e69:0xdb68799c2506637b!8m2!3d35.1029514!4d-106.571218) to UNM and get off at the [Central @ Yale stop](https://www.google.com/maps/place/Central+Ave+SE+%26+Yale+Blvd+SE,+Albuquerque,+NM+87106/@35.0809332,-106.6242465,17z/data=!3m1!4b1!4m5!3m4!1s0x87220b67234b4521:0x614bdc983b3f0db1!8m2!3d35.0809332!4d-106.6220578). Bus fare is $1 per ride or $6 for a 3-day pass (unlimited rides). Passes may be purchased from the Uptown Transit Center kiosk. Get bus schedules [here](http://www.cabq.gov/transit/bus-routes-and-schedules/?utm_source=website&utm_medium=homepage&utm_content=bus-schedules&utm_campaign=quick-links-bus-schedules).
 
-**Hotel to airport:** No shuttle is available from the hotel to the airport. You will have to take a taxi. Try to carpool with fellow workshop participants.
-
 ### **Hotel**
 
-**Hotel check-in:** A block of rooms have been reserved for workshop participants, and participant names have been provided to the hotel. Please notify the hotel that you are part of the Environmental Data Initiative workshop upon check-in to verify that you are receiving a room from this block. Hotel information may be obtained [here](https://albuquerqueuptown.place.hyatt.com/en/hotel/home.html).
+**Hotel check-in:** A block of rooms have been reserved for us, and names have been provided to the hotel. Please notify the hotel that you are part of the Environmental Data Initiative workshop upon check-in to verify that you are receiving a room from this block. Hotel information may be obtained [here](https://albuquerqueuptown.place.hyatt.com/en/hotel/home.html).
 
 **Workshop:** Please plan to arrive a little before 08:30 am to enable start time at 08:30. Wireless access information will be available.
 
