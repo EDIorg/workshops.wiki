@@ -6,7 +6,7 @@
 ](https://www.google.com/maps/place/Hyatt+Place+Albuquerque%2FUptown/@35.1048992,-106.5696602,17z/data=!3m1!4b1!4m5!3m4!1s0x87220ace57fd3a51:0xd2e0d79ab3fe3edc!8m2!3d35.1048992!4d-106.5674715)
 ### Transportation
 
-**Travel to Albuquerque, NM:** Your travel arrangements have been coordinated and finalized by Carol Jenkins-Espinosa; you should have already received all travel details in a separate email. If you have any remaining travel questions, please contact Carol at carol.jenkins@wisc.edu.
+**Travel to Albuquerque, NM:** Your travel arrangements will be coordinated and finalized by Carol Jenkins-Espinosa; Please contact Carol at carol.jenkins@wisc.edu to arrange for your travel. Travel days are Monday, 16 March and Friday, 20 March.
 
 **Airport to hotel:** No shuttle is available from the airport to the hotel. You will have to take a taxi. Try to carpool with fellow workshop participants.
 
