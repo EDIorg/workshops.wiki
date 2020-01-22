@@ -8,7 +8,7 @@
 
 **Travel to Albuquerque, NM:** Your travel arrangements will be coordinated and finalized by Carol Jenkins-Espinosa; Please contact Carol at carol.jenkins@wisc.edu to arrange for your travel. Travel days are Monday, 16 March 2020 and Friday, 20 March 2020.
 
-**Airport to hotel:** No shuttle is available from the airport to the hotel. You will have to take a taxi. Try to carpool or take the public bus.
+**Airport to hotel:** No shuttle is available from the airport to the hotel. You will have to take a taxi. Try to carpool or take the public bus (#50 Airport/Downtown. Look for the Bus Stop Signs on the lower level at the west end of the shuttle island).
 
 **Getting to UNM and back to the Hyatt:** You can take the Red Line bus (#766) from the [Uptown Transit Center](https://www.google.com/maps/place/U.T.C.+Bay+D/@35.1029514,-106.5734067,17z/data=!3m1!4b1!4m5!3m4!1s0x87220ad02fe75e69:0xdb68799c2506637b!8m2!3d35.1029514!4d-106.571218) to UNM and get off at the [Central @ Yale stop](https://www.google.com/maps/place/Central+Ave+SE+%26+Yale+Blvd+SE,+Albuquerque,+NM+87106/@35.0809332,-106.6242465,17z/data=!3m1!4b1!4m5!3m4!1s0x87220b67234b4521:0x614bdc983b3f0db1!8m2!3d35.0809332!4d-106.6220578). Bus fare is $1 per ride or $6 for a 3-day pass (unlimited rides). Passes may be purchased from the Uptown Transit Center kiosk. Get bus schedules [here](http://www.cabq.gov/transit/bus-routes-and-schedules/?utm_source=website&utm_medium=homepage&utm_content=bus-schedules&utm_campaign=quick-links-bus-schedules).
 
